@@ -4,6 +4,8 @@ A web app that recommends movies from a few ratings. It uses **collaborative fil
 
 **Live demo: [recsys-movie-recommender.vercel.app](https://recsys-movie-recommender.vercel.app)**
 
+> Part of my portfolio: [see all projects](https://github.com/IslaHaoues)
+
 | Home | Rating movies |
 |---|---|
 | ![Home page](docs/home.jpg) | ![Rating page](docs/rate.jpg) |
@@ -154,8 +156,8 @@ ndcgs.append((hit * discounts).sum() / idcg)
 Requires Node.js 20 or newer.
 
 ```bash
-git clone https://github.com/BAKER-2/recsys-movie-recommender.git
-cd recsys-movie-recommender
+git clone https://github.com/IslaHaoues/recommender-movie-website.git
+cd recommender-movie-website
 npm install
 cp .env.example .env.local   # then paste your free TMDB API key into .env.local
 npm run dev                  # open http://localhost:3000
